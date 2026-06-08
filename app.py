@@ -12,7 +12,7 @@ st.set_page_config(
 
 @st.cache_data
 def load_data():
-    df = pd.read_excel("spacez_reviews_dataset.xlsx", sheet_name="Reviews")
+    df = pd.read_csv("Spacz_Synthetic_reviews - Reviews (1).csv")
     return df
 
 df = load_data()
